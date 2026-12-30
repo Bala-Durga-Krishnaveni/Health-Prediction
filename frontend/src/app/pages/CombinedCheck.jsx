@@ -82,7 +82,7 @@ export default function CombinedCheck() {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("http://127.0.0.1:5000/api/combined/check", {
+      const res = await fetch("/api/combined/check", {
         method: "POST",
         headers: { "Content-Type": "application/json", Authorization: `Bearer ${localStorage.getItem("auth_token")}` },
         body: JSON.stringify({
