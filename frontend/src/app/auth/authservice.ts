@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "/api/auth...";
+const API = "/api/auth";
 
 export interface User {
   id?: string;
