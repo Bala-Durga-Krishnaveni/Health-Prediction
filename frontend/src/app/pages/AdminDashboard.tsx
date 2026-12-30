@@ -108,7 +108,7 @@ const AdminDashboard = () => {
   const [bulkMessage, setBulkMessage] = useState('');
 
   const adminFetch = useCallback((path: string, options: RequestInit = {}) =>
-    fetch(`http://localhost:5000/api/admin/${path}`, {
+    fetch(`/api/admin/${path}`, {
       ...options,
       headers: { Authorization: `Bearer ${localStorage.getItem('auth_token')}` },
     }), []);
@@ -127,7 +127,7 @@ const AdminDashboard = () => {
         }
 
         const response = await fetch(
-          `http://localhost:5000/api/admin/dashboard?period=${timeFilter}`,
+          `/api/admin/dashboard?period=${timeFilter}`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
